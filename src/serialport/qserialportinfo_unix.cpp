@@ -20,6 +20,7 @@
 #include <errno.h>
 #include <sys/types.h> // kill
 #include <signal.h>    // kill
+#include <sys/ioctl.h>
 
 #include "qtudev_p.h"
 
