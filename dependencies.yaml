@@ -1,4 +1,4 @@
 dependencies:
   ../qtbase:
-    ref: 74e8bd01d3a36bc99622b7e8d3333bd9e71c5064
+    ref: 573d10f17cff1c32a61bf4f5e057859acc6afc0e
     required: true
